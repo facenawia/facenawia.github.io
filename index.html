@@ -166,9 +166,62 @@ section {
     }
     .mapa iframe { display: block; width: 100%; height: 450px; border: 0; }
 
+    /* ---------- Agenda ---------- */
+    .agenda-bloque { margin-top: 12px; margin-bottom: 20px; }
+    .agenda-lista {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 18px;
+      border-top: 1px solid var(--color-borde);
+    }
+    .agenda-lista li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 16px;
+      padding: 10px 4px;
+      border-bottom: 1px solid var(--color-borde);
+    }
+    .agenda-hora {
+      min-width: 128px;
+      font-weight: 700;
+      color: var(--color-primario);
+    }
+    .agenda-detalle {
+      flex: 1 1 260px;
+    }
+    .agenda-disertante {
+      font-weight: 700;
+    }
+    .agenda-titulo {
+      font-size: 0.95rem;
+      color: #4a5568;
+      margin-top: 2px;
+      line-height: 1.45;
+    }
+    .agenda-pausa {
+      background: var(--color-suave);
+      color: var(--color-primario-osc);
+      font-weight: 600;
+      font-style: italic;
+    }
+    .link-resumen {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 2px 10px;
+      border: 1px solid var(--color-primario);
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .link-resumen:hover {
+      background: var(--color-primario);
+      color: #fff;
+    }
+
     /* ---------- Auspiciantes ---------- */
     .logos {
-      display: flex; flex-wrap: wrap; gap: 36px;
+      display: flex; flex-direction: column; gap: 36px;
       align-items: center; justify-content: center; margin-top: 20px;
     }
     .logos img { max-height: 140px; max-width: min(340px, 100%); height: auto; width: auto; }
@@ -275,66 +328,314 @@ section {
     <h2>Agenda</h2>
 
     <h3>Jueves 3 de diciembre</h3>
-    <ul class="lista">
-      <li>
-        <strong>10:30 – 12:00 h</strong>
-        <ul>
-          <li>Inscripción</li>
-          <li>Charla invitada 1</li>
-        </ul>
-      </li>
-    </ul>
+    <div class="agenda-bloque">
+      <h4>Mañana</h4>
+      <ul class="agenda-lista">
+        <li>
+          <span class="agenda-hora">10:30 – 11:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Bienvenida Decano</div>
+          </div>
+        </li>
+        <li>
+          <span class="agenda-hora">11:00 – 11:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Maria Ines Pisarello (FaCENA)</div>
+            <div class="agenda-titulo">Detección automática de infarto de miocardio a partir de ecocardiografía multivista mediante redes neuronales convolucionales 3D</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1blD-0rtlPde00N-85-feP1ONKl25pPvc" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li class="agenda-pausa">
+          <span class="agenda-hora"></span>
+          <div class="agenda-detalle">Coffee Break</div>
+        </li>
+        <li>
+          <span class="agenda-hora">12:00 – 12:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Ivan Rodriguez</div>
+          </div>
+        </li>
+        <li>
+          <span class="agenda-hora">12:30 – 13:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">gente Brasil</div>
+          </div>
+        </li>
+      </ul>
+
+      <h4>Tarde</h4>
+      <ul class="agenda-lista">
+        <li>
+          <span class="agenda-hora">14:00 – 14:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Angelina, Emilio</div>
+            <div class="agenda-titulo">Autoencoders de grafos para el reposicionamiento de fármacos en cáncer</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1Gm-6tm6Xt8MhnRSYwr8rAKnndLauiVRk" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:15 – 14:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Leiva Falcòn, Ayelen</div>
+            <div class="agenda-titulo">Modelo de clasificación basado en inteligencia artificial y quimioinformática para la predicción de capacidad antioxidante</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=13_JwMEnsBTbRIpothnoJmNONde0jwrhn" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:30 – 14:45 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Godoy, Rocío</div>
+            <div class="agenda-titulo">Análisis de infracciones y retiros vehiculares en Corrientes Capital: dashboard interactivo y modelado del no retiro mediante aprendizaje automático</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1-xWrJh8Xq0BiFu4IZgZ_EpRSq13fFmjs" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:45 – 15:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Cabrera, Clara</div>
+            <div class="agenda-titulo">Ponderación dinámica de factores para selección de acciones mediante filtro de Kalman con EM en línea</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1uqYwxO4rdTBSmvn3qmfn9XxxlDKCd2wm" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">15:00 – 15:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Ferreyra, Florencia</div>
+            <div class="agenda-titulo">Clasificación multiclase de cultivos en la provincia de Córdoba mediante redes neuronales profundas y su transferencia a la provincia del Chaco</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=15pBLiOtE-z-eM7wl75wFK94ZxiH03Fw3" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">15:15 – 15:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Hermman, Carlos</div>
+            <div class="agenda-titulo">Inteligencia predictiva en la administración tributaria: una aplicación de Machine Learning a la gestión de deuda</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=16dazfyc2_4_YCqBTOeoncSHm4RKOTi_6" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li class="agenda-pausa">
+          <span class="agenda-hora"></span>
+          <div class="agenda-detalle">Coffee Break</div>
+        </li>
+        <li>
+          <span class="agenda-hora">16:00 – 16:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Vallejos, Julian</div>
+            <div class="agenda-titulo">Un agente de IA como asistente de procesos de inscripciones a ofertas educativas</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1g6-XjWe1VJZdG6RuU6f1MGK66_lXhsGx" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">16:15 – 16:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Canteros, Luciana</div>
+            <div class="agenda-titulo">Evaluación de consistencia factual en resúmenes legales abstractivos: un enfoque híbrido utilizando SummaC-ZS y LLM-as-a-Judge</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1fphBNP7_9spi_yTBVYMaN4dWo95Vadwc" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">16:30 – 16:45 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Valenzuela, Fátima</div>
+            <div class="agenda-titulo">De la investigación histórica al aula: inteligencia artificial generativa, anotación semántica y transformación de las prácticas de enseñanza en Humanidades</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1ZFzYTWT2SjFSwVu_e4WuCvJvMtQJ5l15" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">16:45 – 17:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Cardozo, Carola</div>
+            <div class="agenda-titulo">Inteligencia artificial aplicada a asuntos legales</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=19ROSjmDOJMAyZlp5Jc8ShMrwA85D4tRv" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">17:00 – 17:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Mansilla Fernández</div>
+            <div class="agenda-titulo">Diseño de un prototipo educativo asistido por inteligencia artificial para la planificación del control estratégico de la garrapata común del bovino</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1s8hD42drn_bA7H_XvGyIjJhMt3glqAm5" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+      </ul>
+    </div>
 
     <h3>Viernes 4 de diciembre</h3>
-    <ul class="lista">
-      <li>
-        <strong>09:00 – 10:30 h</strong>
-        <ul>
-          <li>Charla invitada 2</li>
-          <li>Exposiciones (4)</li>
-        </ul>
-      </li>
-      <li>
-        <strong>11:00 – 12:30 h</strong>
-        <ul>
-          <li>Charla invitada 3</li>
-          <li>Exposiciones (4)</li>
-        </ul>
-      </li>
-      <li>
-        <strong>14:00 – 15:30 h</strong>
-        <ul>
-          <li>Charla invitada 4</li>
-          <li>Exposiciones (4)</li>
-        </ul>
-      </li>
-    </ul>
+    <div class="agenda-bloque">
+      <h4>09:00 – 10:30 h</h4>
+      <ul class="agenda-lista">
+        <li>
+          <span class="agenda-hora">09:00 – 09:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Pulido, Manuel</div>
+            <div class="agenda-titulo">Cuantificación de la incerteza con IA para el desarrollo de sistemas de alerta de tormentas severas</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/file/d/1FJhgReQ_gfaYEs4Nyw9M92dUAGXJr5FB/view?usp=drive_link" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">09:30 – 09:45 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Carruthers, Juan</div>
+            <div class="agenda-titulo">Predicción de brotes de dengue en la región trifronteriza Argentina–Brasil–Paraguay</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1jSFIB6oABKP8B67ABuhkDcVJoNNbdCKN" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">09:45 – 10:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Aguirre, Axel</div>
+            <div class="agenda-titulo">Predicción meteorológica a muy corto plazo de eventos convectivos severos mediante redes neuronales espaciotemporales entrenadas con datos sintéticos de reflectividad de radar meteorológico en combinación con datos reales</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1AEyAxglEtbWuCWSzeBvjn4-6b6MXch__" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">10:00 – 10:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Rodríguez, Iván</div>
+          </div>
+        </li>
+        <li>
+          <span class="agenda-hora">10:15 – 10:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Juan Pablo Diaz</div>
+            <div class="agenda-titulo">Validación metodológica para la evaluación cognitiva remota: seguimiento ocular online</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1vGqKimeVg7l7mLcAqIF-OV_UUYZG5nM3" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li class="agenda-pausa">
+          <span class="agenda-hora"></span>
+          <div class="agenda-detalle">Coffee Break</div>
+        </li>
+      </ul>
+
+      <h4>11:00 – 12:30 h</h4>
+      <ul class="agenda-lista">
+        <li>
+          <span class="agenda-hora">11:00 – 11:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Manzolillo, Santiago</div>
+          </div>
+        </li>
+        <li>
+          <span class="agenda-hora">11:30 – 11:45 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Medina Maria Etel</div>
+            <div class="agenda-titulo">Inteligencia artificial aplicada a la evaluación neuropsicológica en demencias y otras enfermedades neurodegenerativas</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1XEuTWiZAoUz7C5ts_R5qvxewX8Dhs8lJ" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">11:45 – 12:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Smulever, Federico</div>
+            <div class="agenda-titulo">Recuperación estructural para LLMs legales: un grafo heterogéneo con scoring multi-eje, reranking y control NLI</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1Jv3FY1yzCj8v8vs3MVgr9k4OvPeFiDJS" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">12:00 – 12:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Vargas, Francisco</div>
+            <div class="agenda-titulo">Sistema de búsquedas semánticas para jurisprudencia en el ámbito jurídico “JEIA”</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1fezAkKfqRiAMnqfhl_vK5OLQwLR6tzta" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">12:15 – 12:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Di Rado, Ariel</div>
+            <div class="agenda-titulo">Una mirada geométrica y variacional sobre los Transformers desde la ingeniería</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1hOm3DI76NnWZGZaogKZzQ7RLjKZFqewH" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li class="agenda-pausa">
+          <span class="agenda-hora"></span>
+          <div class="agenda-detalle">Almuerzo</div>
+        </li>
+      </ul>
+
+      <h4>14:00 – 15:30 h</h4>
+      <ul class="agenda-lista">
+        <li>
+          <span class="agenda-hora">14:00 – 14:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Castro, Guillermo</div>
+            <div class="agenda-titulo">Modelado numérico de la degradación de la resistencia en materiales dúctiles empleando PINNs</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1p88r_V0k2Few0Ad4BKejlRBvtYCQM0OR" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:15 – 14:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Rodas, Claudio</div>
+            <div class="agenda-titulo">Aprendizaje de ondas de gravedad mediante Neural Implicit Flow</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1XrVpt68Z6hggZFDTL0ggSLOMMOA21Cft" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:30 – 14:45 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Gerometta, Bruno</div>
+            <div class="agenda-titulo">Aplicación de redes neuronales con información física para la detección, localización y cuantificación de daños en estructuras</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1bAeess0_e_BbKwS3rNLspDNyo1Evrqpi" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">14:45 – 15:00 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Torres, Melani</div>
+            <div class="agenda-titulo">Deblurring probabilístico de predicciones de reflectividad mediante modelos generativos basados en Flow Matching</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1yXXyRmfZ3o1mmKy-W3rS-PK3oIiRpw9X" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">15:00 – 15:15 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Bastiani, Renzo</div>
+            <div class="agenda-titulo">Redes neuronales para el predimensionado de cerchas de naves industriales: arquitectura, validación y uso</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=18euVyJ28TR6URPvU44oHRzuBMDkPIXAz" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li>
+          <span class="agenda-hora">15:15 – 15:30 h</span>
+          <div class="agenda-detalle">
+            <div class="agenda-disertante">Paredes, Federico</div>
+            <div class="agenda-titulo">Aplicaciones web para la determinación de parámetros físicos de suelo mediante programación asistida por inteligencia artificial</div>
+          </div>
+          <a class="link-resumen" href="https://drive.google.com/open?id=1pjTj16_Nuw4fAAdI4YADMSgDf-cC_dqj" target="_blank" rel="noopener">Ver resumen</a>
+        </li>
+        <li class="agenda-pausa">
+          <span class="agenda-hora"></span>
+          <div class="agenda-detalle">Coffee Break</div>
+        </li>
+      </ul>
+    </div>
 
   </div>
-</section>  
-    
+</section>
+
     <!-- ======================= PARTICIPACIÓN ======================= -->
-<!--    <section class="alt" id="participacion">
+    <section class="alt" id="participacion">
       <div class="contenedor">
-        <h2>Agenda </h2>
-        <ul class="lista">
-          <li>	  Jueves 3 de diciembre de 10:30 a 12:00 horas. <br>
-	    Inscripcion. Charla Invitada 1.<br>
-	  <li>	  Viernes 4 de diciembre.<br>
-	     9 a 10:30 horas. Charla Invitada 2. Exposiciones (x4). <br>
-	11 a 12:30 horas. Charla Invitada 3. Exposiciones (x4).
-	14 a 15:30 horas. Charla Invitada 4. Exposiciones (x4). </p>
+        <h2>Presentación de trabajos</h2>
+
+        <p>Se invita a investigadores, docentes y estudiantes de las distintas unidades académicas de la Universidad Nacional del Nordeste, así como a integrantes de otras instituciones y empresas de la región, a presentar trabajos de investigación relacionados con las áreas temáticas del workshop.</p>
+        <ul class="lista">	  
+          <li> Quienes quieran exponer sus trabajos, deben primero realizar la "INSCRIPCION AL WORKSHOP" y luego realizar el "ENVÍO DE RESUMEN"</li>
+          <li> Presentaciones orales de 15 minutos.</li>
+	  <li> Los resúmenes del workshop serán publicados en la revista FaCENA.  </li>
+	  <li> Se recepcionará los resúmenes hasta el 27 de noviembre. </li>
         </ul>
+        <p>*Para el envío del RESUMEN, se deberá adjuntar como .pdf, con un máximo de 500 palabras, utilizando el siguiente template de referencia: <a href="https://docs.google.com/document/d/1Y6HXta0eqi3hlGFildSGkhiofMREJ6W-/edit?usp=sharing&ouid=118084615670875491835&rtpof=true&sd=true" target="_blank" rel="noopener">resumen_template</a>. </p>
       </div>
     </section>
- -->
+
     <!-- ======================= SEDE ======================= -->
     <section class="alt" id="sede">
       <div class="contenedor">
         <h2>Sede</h2>
         <p>El workshop se realizará en Campus Deodoro Roca, situado en Avenida Libertad 5460, Facultad de Ciencias Exactas y Naturales y Agrimensura (FaCENA) - Universidad Nacional del Nordeste (UNNE), Corrientes, Argentina. <br></p>
-		<p>La charla de apertura tendrá lugar el día 3 de diciembre en el salon auditorio (primer piso) del edificio de Ingeniería.</p>
-		<p>Las disertaciones tendrán lugar el día 4 de diciembre en el aula de posgrado de FaCENA.</p>
+		<p>Las disertaciones tendrán lugar en el Aula Magna del edificio de FaCENA ambos días.</p>
         <div class="mapa">
 			<!-- 
           <iframe
@@ -353,25 +654,6 @@ section {
       </div>
     </section>
 
-
-    <!-- ======================= ORADORES INVITADOS ======================= -->
-    <section id="oradores">
-      <div class="contenedor">
-        <h2>Oradores invitados</h2>
-<ul class="lista">
-<li>	Se dictarán 4 charlas invitadas de 30 min, oradores a confirmar.
-        </ul>
-      </div>
-    </section>
-       <!-- <ul class="lista">
-           <li>Dr./Dra. [Nombre Apellido] – [Institución] ([País])</li>
-          <li>Dr./Dra. [Nombre Apellido] – [Institución] ([País])</li>
-          <li>Dr./Dra. [Nombre Apellido] – [Institución] ([País])</li>
-          <li>Dr./Dra. [Nombre Apellido] – [Institución] ([País])</li>
-        </ul>->
-    <section id="auspicios">
-      </div>
-    </section>
 
     <!-- ======================= COMITÉ ORGANIZADOR ======================= -->
     <section class="alt" id="comite">
